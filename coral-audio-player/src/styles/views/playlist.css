@@ -1,0 +1,3 @@
+/* Playlist view styles */
+.track-list { list-style: none; padding: 0; }
+.track-list li { padding: 6px 0; }

@@ -1,0 +1,14 @@
+.album-thumbnail {
+    height: 90cqh;
+    width: 90cqh;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+#track-seek-bar {
+    width: 100%;
+}
+
+#volume-slider {
+    width: 50%;
+}

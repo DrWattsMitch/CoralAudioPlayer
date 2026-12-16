@@ -1,0 +1,19 @@
+.app {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 1fr 72px;
+  grid-template-areas: "sidebar view" "player player";
+  height: 100vh;
+}
+.sidebar { grid-area: sidebar; background: var(--panel); padding: 16px; }
+.sidebar a { display: block; padding: 6px 0; }
+.view { grid-area: view; padding: 24px; overflow-y: auto; }
+.player-bar {
+  grid-area: player;
+  container-type: size; /* lets children use cqh/cqw relative to the bar */
+  background: var(--panel);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+}
