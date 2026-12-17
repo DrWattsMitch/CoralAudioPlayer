@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="8 18 64 64" fill="none">
+<path 
+  d="M 50 30 L 15 40 Q 10 50 14 60 L 50 70 Z"
+  stroke="black"
+  stroke-width="3"
+  fill="none"
+/>
+<path
+  d="M 54 44 A 4 5 1 1 1 54 56"
+  stroke="black"
+  stroke-width="2"
+  fill="none"
+/>
+<path
+  d="M 54 38 A 4 5 1 1 1 54 62"
+  stroke="black"
+  stroke-width="2"
+  fill="none"
+/>
+<path
+  d="M 54 32 A 4 5 1 1 1 54 68"
+  stroke="black"
+  stroke-width="2"
+  fill="none"
+/>
+</svg>
