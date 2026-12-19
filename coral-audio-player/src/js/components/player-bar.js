@@ -11,14 +11,14 @@ export function renderPlayerBar(el) {
     </div>
   `;
 
-  el.querySelector("#btn-toggle").addEventListener("click", () => player.toggle());
+  el.querySelector("#btn-toggle-play").addEventListener("click", () => player.toggle());
   el.querySelector("#btn-next").addEventListener("click", () => {
     const next = queue.next();
     if (next) player.play(next);
   });
 
   player.subscribe(({ currentTrack, isPlaying }) => {
-    el.querySelector("#btn-toggle").textContent = isPlaying ? "Pause" : "Play";
+    el.querySelector("#btn-toggle-play").textContent = isPlaying ? "Pause" : "Play";
     el.querySelector("#now-playing").textContent = currentTrack
       ? `${currentTrack.title} — ${currentTrack.artist}`
       : "Nothing playing";

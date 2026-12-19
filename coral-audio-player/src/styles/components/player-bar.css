@@ -1,3 +1,13 @@
+.player-bar {
+  grid-area: player;
+  container-type: size; /* lets children use cqh/cqw relative to the bar */
+  background: var(--panel);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+}
+
 .player-bar-element {
     min-width: 0;
     height: 100%;

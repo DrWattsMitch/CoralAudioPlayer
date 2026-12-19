@@ -1,19 +1,19 @@
 .app {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: 200px 1fr 280px;
   grid-template-rows: 1fr 72px;
-  grid-template-areas: "sidebar view" "player player";
+  grid-template-areas:
+    "sidebar view queue"
+    "player  player player";
   height: 100vh;
 }
-.sidebar { grid-area: sidebar; background: var(--panel); padding: 16px; }
+
+/* shared look */
+.sidebar { background: var(--panel); padding: 16px; overflow-y: auto; }
 .sidebar a { display: block; padding: 6px 0; }
+
+/* placement */
+.sidebar-left  { grid-area: sidebar; }
+.sidebar-right { grid-area: queue; }
+
 .view { grid-area: view; padding: 24px; overflow-y: auto; }
-.player-bar {
-  grid-area: player;
-  container-type: size; /* lets children use cqh/cqw relative to the bar */
-  background: var(--panel);
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 0 16px;
-}
